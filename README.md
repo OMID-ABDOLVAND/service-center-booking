@@ -24,7 +24,7 @@
 ```env
 SQLLITE_URL=sqlite:///./reservation.db
 ```
-برای تست‌ها مقدار زیر پیشنهاد می‌شود:
+ برای تست‌ها مقدار زیر پیشنهاد می‌شود در فایل `.env.sample`:
 ```env.test
 SQLLITE_URL=sqlite:///./test.db
 ```
@@ -36,7 +36,7 @@ SQLLITE_URL=sqlite:///./test.db
 
 ### مراحل نصب
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/OMID-ABDOLVAND/service-center-booking.git
 cd service-center-booking
 python -m venv venv
 venv\Scripts\activate  # یا source venv/bin/activate
