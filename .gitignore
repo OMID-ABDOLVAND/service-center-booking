@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environments
+env/
+venv/
+ENV/
+.venv/
+.ENV/
+
+# FastAPI specific
+instance/
+*.db
+*.sqlite3
+
+# Environment variables
+.env
+.env.test
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Test and coverage
+.coverage
+htmlcov/
+.tox/
+.pytest_cache/
+coverage.xml
+
+# Migrations
+migrations/
+alembic/
